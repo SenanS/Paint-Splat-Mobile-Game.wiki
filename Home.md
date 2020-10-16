@@ -13,4 +13,5 @@
 * [Godot Engine](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html)
 ***
 ## Meeting Notes
+*[Meeting 16th October 2020](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
 
