@@ -1,1 +1,0 @@
-In here we at the meeting notes for each meeting
