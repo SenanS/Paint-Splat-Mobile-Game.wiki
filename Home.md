@@ -12,4 +12,4 @@
 ## Meeting Notes
 
 ## Google drive link
-* [Group 15] (https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing)
+* [Group 15](https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing)
