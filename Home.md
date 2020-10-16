@@ -9,6 +9,7 @@
 * [~~Node school~~](nodeschool.io)
 * [~~GitHub Implementation of browser game~~](github.com/omgimanerd/how-to-build-a-multiplayer-browser-game)
 * [Android App Development](http://web.stanford.edu/class/cs193a/videos.shtml?fbclid=IwAR39sDVi4BiMaQjzMFnzeh-FnCehrHyzVTUdZPFs3cl1dzP5X23zbdBDD7g)
+* [Godot Engine](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html)
 
 ## Meeting Notes
 
