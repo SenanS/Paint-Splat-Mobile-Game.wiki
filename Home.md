@@ -12,6 +12,22 @@
 * [Android App Development](http://web.stanford.edu/class/cs193a/videos.shtml?fbclid=IwAR39sDVi4BiMaQjzMFnzeh-FnCehrHyzVTUdZPFs3cl1dzP5X23zbdBDD7g)
 * [Godot Engine](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html)
 ***
+1. Online Multiplayer Interface (firebase). 
+> * Welcome screen, single, multiplayer, join room etc.
+> * Firebase database interface?
+Moving the tile around the screen randomly. (Link)
+Test screen with tile moving.
+Get Unity to work with Android Studio (Link)
+How will we aim (unity)?
+Controls (touch controls, analogue stick, shoot button) (Link)
+Add a moveable reticle.
+The target & How the paint stays on the board?
+What happens if it overlaps
+Scoring System
+After every stage, check that this works with Unity and Android Studio (CICD).
+Integrating Unity & Android Studio
+
+
 ## Meeting Notes
 * [Meeting 16th October 2020](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
 
