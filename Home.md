@@ -1,7 +1,7 @@
 # Welcome to the CS7CS3---Project-1 wiki!
 
-## [Schedule](https://docs.google.com/spreadsheets/d/16NPM6e5sIOKexGzwXsADaETEgTG9MpvJ7SdMtQSIIpA/edit?usp=sharing)
-## [Google drive link](https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing)
+## [Schedule](https://docs.google.com/spreadsheets/d/16NPM6e5sIOKexGzwXsADaETEgTG9MpvJ7SdMtQSIIpA/edit?usp=sharing) 🔗
+## [Google drive link](https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing) 🔗
 
 ## Resources & Inspiration
 * [~~Multiplayer in Browser~~](github.com/omgimanerd/how-to-build-a-multiplayer-browser-game)
@@ -17,16 +17,16 @@
 1. Online Multiplayer Interface (firebase). 
 > * Welcome screen, single, multiplayer, join room etc.
 > * Firebase database interface?
-2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html)
+2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
 > * Test screen with tile moving.
-> * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM)
+> * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
 
 ***
 ## Basic Unity
 **Senan, Killian & Peter** 
 
 3. How will we aim (unity)?
-> * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs)
+> * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs) 🔗
 > * Add a moveable reticle.
 
 ***
