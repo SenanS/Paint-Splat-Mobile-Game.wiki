@@ -15,19 +15,18 @@
 1. Online Multiplayer Interface (firebase). 
 > * Welcome screen, single, multiplayer, join room etc.
 > * Firebase database interface?
-Moving the tile around the screen randomly. (Link)
-Test screen with tile moving.
-Get Unity to work with Android Studio (Link)
-How will we aim (unity)?
-Controls (touch controls, analogue stick, shoot button) (Link)
-Add a moveable reticle.
-The target & How the paint stays on the board?
-What happens if it overlaps
-Scoring System
-After every stage, check that this works with Unity and Android Studio (CICD).
-Integrating Unity & Android Studio
-
-
+2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html)
+> * Test screen with tile moving.
+> * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM)
+3. How will we aim (unity)?
+> * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs)
+> * Add a moveable reticle.
+4. The target & How the paint stays on the board?
+> * What happens if it overlaps
+5. Scoring System
+> * After every stage, check that this works with Unity and Android Studio (CICD).
+> * Integrating Unity & Android Studio
+***
 ## Meeting Notes
 * [Meeting 16th October 2020](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
 
