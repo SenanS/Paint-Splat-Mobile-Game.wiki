@@ -23,7 +23,7 @@
 
 ***
 ## Basic Unity
-**Senan, Killian & Peter**
+**Senan, Killian & Peter** <br />
 3. How will we aim (unity)?
 > * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs)
 > * Add a moveable reticle.
