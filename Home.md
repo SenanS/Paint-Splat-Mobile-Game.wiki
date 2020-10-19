@@ -12,6 +12,7 @@
 * [Android App Development](http://web.stanford.edu/class/cs193a/videos.shtml?fbclid=IwAR39sDVi4BiMaQjzMFnzeh-FnCehrHyzVTUdZPFs3cl1dzP5X23zbdBDD7g)
 * [Godot Engine](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html)
 ***
+## Firebase & U.I.
 **John & Ailish**
 1. Online Multiplayer Interface (firebase). 
 > * Welcome screen, single, multiplayer, join room etc.
@@ -21,11 +22,14 @@
 > * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM)
 
 ***
-
+## Basic Unity
 **Senan, Killian & Peter**
 3. How will we aim (unity)?
 > * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs)
 > * Add a moveable reticle.
+
+***
+## Advanced Unity
 4. The target & How the paint stays on the board?
 > * What happens if it overlaps
 5. Scoring System
