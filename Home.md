@@ -17,20 +17,21 @@
 1. Online Multiplayer Interface (firebase). 
 > * Welcome screen, single, multiplayer, join room etc.
 > * Firebase database interface?
-2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
-> * Test screen with tile moving.
-> * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
 
 ***
 ## Basic Unity
 **Senan, Killian & Peter** 
+2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
+> * Test screen with tile moving.
+> * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
 
-3. How will we aim (unity)?
-> * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs) 🔗
-> * Add a moveable reticle.
+
 
 ***
 ## Advanced Unity
+3. How will we aim (unity)?
+> * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs) 🔗
+> * Add a moveable reticle.
 4. The target & How the paint stays on the board?
 > * What happens if it overlaps
 5. Scoring System
