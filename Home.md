@@ -39,5 +39,5 @@
 > * Integrating Unity & Android Studio
 ***
 ## Meeting Notes
-* [Notes 16/10 & 19/10](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
+* [Notes](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
 
