@@ -11,6 +11,8 @@
 * [~~GitHub Implementation of browser game~~](github.com/omgimanerd/how-to-build-a-multiplayer-browser-game)
 * [Android App Development](http://web.stanford.edu/class/cs193a/videos.shtml?fbclid=IwAR39sDVi4BiMaQjzMFnzeh-FnCehrHyzVTUdZPFs3cl1dzP5X23zbdBDD7g)
 * [Godot Engine](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html)
+* [How To Make A Multiplayer Game In Unity - Client-Server - Mirror Networking](https://www.youtube.com/watch?v=5LhA4Tk_uvI&list=PLS6sInD7ThM1aUDj8lZrF4b4lpvejB2uB)
+* [Embedded unity within the android app - Practice for Making for Android Library of Unity Project](https://www.youtube.com/watch?v=Ww4NbIubHTc)
 ***
 ## Firebase & U.I.
 **John & Ailish**
@@ -20,7 +22,7 @@
 
 ***
 ## Basic Unity
-**Senan, Killian & Peter** 
+**Senan, Killian, Shijun & Peter** 
 2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
 > * Test screen with tile moving.
 > * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
