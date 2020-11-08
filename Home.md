@@ -18,29 +18,25 @@
 
 ***
 ## Basic Unity
-**Senan, Killian, Shijun & Peter** 
-
-2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
+1. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
 > * Test screen with tile moving.
 > * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
 
 ***
 ## Advanced Unity
-** John & Ailish**
-
-3. How will we aim (unity)?
+2. How will we aim (unity)?
 > * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs) 🔗
 > * Add a moveable reticle.
-4. The target & How the paint stays on the board?
+3. The target & How the paint stays on the board?
 > * What happens if it overlaps
-5. Scoring System
+4. Scoring System
 > * After every stage, check that this works with Unity and Android Studio (CICD).
 > * Integrating Unity & Android Studio
 
 ***
 ## Firebase & U.I.
 **John & Ailish**
-1. Online Multiplayer Interface (firebase). 
+5. Online Multiplayer Interface (firebase). 
 > * Welcome screen, single, multiplayer, join room etc.
 > * Firebase database interface?
 
