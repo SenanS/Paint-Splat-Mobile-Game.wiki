@@ -1,8 +1,8 @@
 # Welcome to the CS7CS3---Project-1 wiki!
-
-## [Schedule](https://docs.google.com/spreadsheets/d/16NPM6e5sIOKexGzwXsADaETEgTG9MpvJ7SdMtQSIIpA/edit?usp=sharing) 
-## [Google drive link](https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing) 
-## [Meeting Notes](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
+## Management Links 🔗
+* [Schedule](https://docs.google.com/spreadsheets/d/16NPM6e5sIOKexGzwXsADaETEgTG9MpvJ7SdMtQSIIpA/edit?usp=sharing) 
+* [Google drive link](https://drive.google.com/drive/folders/1AdsFVDoPjXAfnXkDF-x2mcqE4S-w4xCt?usp=sharing) 
+* [Meeting Notes](https://docs.google.com/document/d/11WF408x3dV_z4ZOA91SBjQSsyDxbzm1W0pH15dikqaw/edit)
 
 
 ## Resources & Inspiration 🔗
