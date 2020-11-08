@@ -19,6 +19,7 @@
 ***
 ## Basic Unity
 **Senan, Killian, Shijun & Peter** 
+
 2. [Moving the tile around the screen randomly.](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) 🔗
 > * Test screen with tile moving.
 > * [Get Unity to work with Android Studio](https://www.youtube.com/watch?v=0ahGeTNUPLM) 🔗
@@ -26,6 +27,7 @@
 ***
 ## Advanced Unity
 ** John & Ailish**
+
 3. How will we aim (unity)?
 > * [Controls (touch controls, analogue stick, shoot button)](https://www.youtube.com/watch?v=bp2PiFC9sSs) 🔗
 > * Add a moveable reticle.
